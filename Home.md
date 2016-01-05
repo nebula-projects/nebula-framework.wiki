@@ -1,14 +1,13 @@
-# Nebula Framework Reference Guide 
+# Nebula Framework 参考手册
 
-**version: 1.0**
+**版本: 1.0**
 
-The example and basic concepts are similar to Amazon SWF.
+Nebula Framework 参考Amazon SWF进行设计和开发，基本编程模式和概念与SWF类似。Nebula Framework 可以帮助开发人员简单快速的构建可伸缩、高容错性的流程应用。
 
 ## Getting Started
 
 ## Basic Concepts
 
-Nebula Framework make it easy to create scalable and fault-tolerant applications to perform asynchronous tasks that may be long running, remote, or both.  This section provides conceptual information about how Nebula Framework applications work.
 
 ## Programming Guide
 
