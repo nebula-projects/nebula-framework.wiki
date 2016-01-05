@@ -2,4 +2,4 @@
 
 下面图例描述了一个基本的Nebula Framework <br>
 
-![](../images/Nebula-arch.jpg)
+![](images/Nebula-arch.jpg)
